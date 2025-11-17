@@ -98,6 +98,23 @@ contract CakeNft is ERC721, Ownable {
     function _baseURI() internal pure override returns (string memory) {
         return "data:application/json;base64,";
     }
+   // 🧠 Step-by-step:
+
+// abi.encodePacked(svg)
+// Takes the SVG string (e.g. "<svg>...</svg>")
+// Encodes it into a sequence of raw bytes.
+// It’s similar to converting a string into its byte form.
+// string(...)
+// Converts the encoded bytes back into a Solidity string (a minor redundancy, but safe for encoding).
+// bytes(...)
+// Converts the string again into bytes — because the Base64.encode() function only accepts a bytes type.
+// Base64.encode(...)
+// Takes those bytes and converts them into a Base64 string (a text representation of binary data).
+// Example:
+// Input: <svg>cake</svg>
+// Output: PHN2Zz5jYWtlPC9zdmc+
+// ✅ After this line:
+// svgBase64Encoded = "PHN2Zz5jYWtlPC9zdmc+"
 
     function svgToImageURI(string memory svg) public pure returns (string memory) {
         string memory baseURI = "data:image/svg+xml;base64,";

@@ -7,7 +7,7 @@ import Image from "next/image"
 export default function Header() {
     return (
         <nav
-            className="px-8 py-4.5 border-b-[1px] border-zinc-100 flex flex-row justify-between items-center xl:min-h-[77px]"
+            className="px-8 py-4.5 border-b border-zinc-100 flex flex-row justify-between items-center xl:min-h-[77px]"
             style={{ backgroundColor: "#f7eed8" }}
         >
             <div className="flex items-center gap-2.5 md:gap-6">

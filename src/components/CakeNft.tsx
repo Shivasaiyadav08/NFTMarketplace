@@ -172,7 +172,7 @@ export default function NFTContractForm({ contractAddress }: NFTContractFormProp
     }
 
     return (
-        <div className="max-w-2xl min-w-full xl:min-w-lg w-full lg:mx-auto p-6 flex flex-col gap-6 bg-white rounded-xl ring-[4px] border-2 border-pink-500 ring-pink-500/25">
+        <div className="max-w-2xl min-w-full xl:min-w-lg w-full lg:mx-auto p-6 flex flex-col gap-6 bg-white rounded-xl ring-4 border-2 border-pink-500 ring-pink-500/25">
             <div className="flex items-center justify-between">
                 <h2 className="text-xl font-semibold text-zinc-900">Cake NFT Bakery</h2>
             </div>
@@ -187,7 +187,7 @@ export default function NFTContractForm({ contractAddress }: NFTContractFormProp
                         disabled={isBakePending || isBakeConfirming}
                     >
                         {/* Gradient */}
-                        <div className="absolute w-full inset-0 bg-gradient-to-b from-white/25 via-80% to-transparent mix-blend-overlay z-10 rounded-lg" />
+                        <div className="absolute w-full inset-0 bg-linear-to-b from-white/25 via-80% to-transparent mix-blend-overlay z-10 rounded-lg" />
                         {/* Inner shadow */}
                         <div className="absolute w-full inset-0 mix-blend-overlay z-10 inner-shadow rounded-lg" />
                         {/* White inner border */}
@@ -211,7 +211,7 @@ export default function NFTContractForm({ contractAddress }: NFTContractFormProp
                     <h3 className="text-sm font-medium text-zinc-900 mb-3">View an NFT</h3>
 
                     <div className="flex gap-3">
-                        <div className="flex-grow">
+                        <div className="grow">
                             <InputForm
                                 label="Token ID"
                                 placeholder="Enter token ID"

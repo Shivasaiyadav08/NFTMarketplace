@@ -9,7 +9,9 @@ export const metadata: Metadata = {
     description: "A non-custodial marketplace for NFTs",
 }
 
+
 export default function RootLayout(props: { children: ReactNode }) {
+   
     return (
         <html lang="en">
             <head>
@@ -18,6 +20,7 @@ export default function RootLayout(props: { children: ReactNode }) {
             <body className="bg-zinc-50">
                 <Providers>
                     <Header />
+                    
                     {props.children}
                 </Providers>
             </body>
